@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "task-files": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["Week_08_Dissecting/Assignments/Task_7/mcp_server/task_files_server.py"]
+    }
+  }
+}
