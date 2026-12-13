@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: nice that you observed speed/quality increase with the skill; you could mitigate the shortcomings by refining the skill - you can even request it to discuss ideas/questions with you, skill does not have to necessarily bring autonomy, but it should definitely ease the pressure of writing prompts; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 4.25b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice
+
+## Task 2
+- Awarded: 0.25b
+- Commentary: line-based chunking is indeed straightforward, but for code files, AST would have been better; if you apply line-based chunking, the lines at the edge of a chunk may lose information from the surrouding lines in the next/previous chunks, hence chunks should partially overlap to prevent this; moreover, your approach is not bound to python code file, yet you restrict it only to such files (configs, docs, etc. are also a relevant part of a repository)
+
+## Task 3
+- Awarded: 1b
+- Commentary: TF-IDF is okay, but at least a small embedding model would have been better; same for storage - a vector database would have you try new things
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice
+
+## Task 5
+- Awarded: 1b
+- Commentary: cool that your setup worked for our problem
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: you are correct that deterministic dependency-based retrieval would ensure precise understanding of the method, while RAG can enrich the context with repository-based knowledge and constraints
