@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: you are correct that deterministic dependency-based retrieval would ensure precise understanding of the method, while RAG can enrich the context with repository-based knowledge and constraints
+
+# Week 08 Dissecting
+- Awarded: 5b out of 5b
+- Commentary: task 1- professors also appreciate structured text when it comes to that :D; task 2 - did you also try invoking the command?; task 4 - custom agents is another option here, as well as potentially this https://github.com/anthropics/claude-code/issues/27359 (each works with different settings and different use cases)
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 0b
